@@ -1,6 +1,5 @@
 # SweepBreak
 
-![SweepBreak Logo](https://img.shields.io/github/license/SweepBreak/sweepbreak)
 
 **[ BSC / EIP-7702 Rescue ]**
 
