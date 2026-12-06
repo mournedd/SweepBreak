@@ -17,32 +17,32 @@ A comprehensive multi-chain token operations tool that enables safe, gas-sponsor
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                        SweepBreak TUI                          │
-│                  (Rust + Ratatui + Tokio)                      │
+│                        SweepBreak TUI                           │
+│                  (Rust + Ratatui + Tokio)                       │
 └─────────────────────────────────────────────────────────────────┘
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
-│                  Solidity Smart Contracts                      │
-│  ┌─────────────────┐  ┌──────────────────┐  ┌────────────────┐ │
-│  │ RescueContract  │  │ EIP7702Delegate  │  │ GasStation     │ │
-│  │ - Batch Rescue  │  │ - ECDSA Fallback │  │ - Credits      │ │
-│  │ - Claim Manager │  │ - ERC-1271       │  │ - Sponsor Pool │ │
-│  │ - Sponsor Pool  │  │ - Signature      │  │ - Withdrawals  │ │
-│  └─────────────────┘  └──────────────────┘  └────────────────┘ │
-│                                                                   │
-│  ┌─────────────────┐  ┌──────────────────┐  ┌────────────────┐ │
-│  │ TokenVault      │  │ ClaimEscrow      │  │ Liquidity      │ │
-│  │ - Secure Vault  │  │ - Time-locked    │  │ - LP Rescue    │ │
-│  │ - Access Control│  │ - Cancellation   │  │                │ │
-│  └─────────────────┘  └──────────────────┘  └────────────────┘ │
+│                  Solidity Smart Contracts                       │
+│  ┌─────────────────┐  ┌──────────────────┐  ┌────────────────┐  │
+│  │ RescueContract  │  │ EIP7702Delegate  │  │ GasStation     │  │
+│  │ - Batch Rescue  │  │ - ECDSA Fallback │  │ - Credits      │  │
+│  │ - Claim Manager │  │ - ERC-1271       │  │ - Sponsor Pool │  │
+│  │ - Sponsor Pool  │  │ - Signature      │  │ - Withdrawals  │  │
+│  └─────────────────┘  └──────────────────┘  └────────────────┘  │
+│                                                                 │
+│  ┌─────────────────┐  ┌──────────────────┐  ┌────────────────┐  │
+│  │ TokenVault      │  │ ClaimEscrow      │  │ Liquidity      │  │
+│  │ - Secure Vault  │  │ - Time-locked    │  │ - LP Rescue    │  │
+│  │ - Access Control│  │ - Cancellation   │  │                │  │
+│  └─────────────────┘  └──────────────────┘  └────────────────┘  │
 └─────────────────────────────────────────────────────────────────┘
                               │
                               ▼
 ┌─────────────────────────────────────────────────────────────────┐
 │                    EVM Networks                                 │
-│         BSC (56/97) | Ethereum (1) | Polygon (137)            │
-│         Arbitrum (42161) | Optimism (10)                      │
+│         BSC (56/97) | Ethereum (1) | Polygon (137)              │
+│         Arbitrum (42161) | Optimism (10)                        │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
