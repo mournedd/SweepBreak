@@ -1,0 +1,37 @@
+# Solidity Build Artifacts
+rescue-contract/out/
+rescue-contract/cache/
+rescue-contract/lib/forge-std/
+
+# TUI Build Artifacts
+token-tui/target/
+token-tui/Cargo.lock
+token-tui/deps/
+token-tui/build/
+
+# IDE Files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment Files
+.env
+.env.local
+.env.*.local
+
+# Certificate files
+*.pem
+*.key
+*.crt
+
+# Test coverage
+coverage/
+
+# Debug
+*.log
+node_modules/
+
+# Foundry
+!**/.gitignore

@@ -1,0 +1,16 @@
+[package]
+name = "sweepbreak"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.4", features = ["derive"] }
+ratatui = "0.27"
+tokio = { version = "1.37", features = ["full"] }
+serde_json = "1.0"
+anyhow = "1.0"
+strum = { version = "0.26", features = ["derive"] }
+
+[[bin]]
+name = "sweepbreak"
+path = "src/main.rs"
